@@ -1,0 +1,115 @@
+* {
+  background-color: rgb(253, 219, 219);
+}
+
+.h1 {
+  text-decoration: underline;
+}
+
+.center,
+.submit-container {
+  text-align: center;
+}
+
+/* table style */
+td {
+  padding: 10px;
+}
+
+.register-table {
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table,
+tr,
+td {
+  border: 4px grey solid;
+  border-collapse: collapse;
+}
+
+caption {
+  font-size: 25px;
+}
+
+/* inputs */
+input,
+select {
+  padding: 10px;
+  border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
+
+/* any label */
+label {
+  margin: 10px 20px 10px 5px;
+  text-align: left;
+  font-size: 20px;
+}
+
+textarea {
+  width: 100%;
+  height: 70px;
+  resize: none;
+  border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
+
+/* login form */
+.login legend {
+  color: red;
+  font-size: 30px;
+  font-weight: bold;
+}
+.login fieldset {
+  width: 500px;
+  border: 4px rgb(130, 130, 232) solid;
+  margin-left: auto;
+  margin-right: auto;
+}
+.login input.text {
+  width: 90%;
+  margin-bottom: 10px;
+}
+
+.third-l-item {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.fourth-l-item {
+  font-size: larger;
+}
+
+.fifth-l-item {
+  color: brown;
+}
+
+.right {
+  text-align: right;
+}
+
+.remember-me-container {
+  margin-top: 5px;
+}
+
+.submit-container {
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+  background-color: rgb(162, 161, 161);
+  font-size: 20px;
+}

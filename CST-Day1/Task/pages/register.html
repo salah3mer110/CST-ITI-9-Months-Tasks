@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+
+<body>
+    <div class="register">
+        <table class="register-table">
+            <caption><u>Registeration Form</u></caption>
+            <form action="main.html">
+                <fieldset>
+                    <!-- Inputs -->
+                    <tr>
+                        <td><label for="fname">First Name</label></td>
+                        <td colspan="2" class="center" name="fname"><input type="text"
+                                placeholder="Enter your first name" id="fname"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="lname">Last Name</label></td>
+                        <td colspan="2" class="center"><input type="text" name="lname"
+                                placeholder="Enter your last name" id="lname">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">Email</label></td>
+                        <td colspan="2" class="center"><input name="email" type="email" placeholder="Enter your email"
+                                id="email">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="password">Password</label></td>
+                        <td colspan="2" class="center"><input type="password" placeholder="Enter your password"
+                                id="password"></td>
+                    </tr>
+                    <!-- Gender -->
+                    <tr>
+                        <td rowspan="2"><label for="gender">Gender</label></td>
+                        <td colspan="2">
+                            <input type="radio" id="f" name="gender">
+                            <label for="f">Female</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <input type="radio" id="m" name="gender">
+                            <label for="m">Male</label>
+                        </td>
+                    </tr>
+                    <!-- Country -->
+                    <tr>
+                        <td>
+                            <label for="country">country</label>
+                        </td>
+                        <td colspan="2" class="center">
+                            <select name="country" id="country">
+                                <option>select a country</option>
+                                <optgroup label="Africa">
+                                    <option value="Egypt">Egypt</option>
+                                    <option value="Sudan">Sudan</option>
+                                    <option value="Libya">Libya</option>
+                                    <option value="Tunisia">Tunisia</option>
+                                    <option value="morocco">morocco</option>
+                                </optgroup>
+                                <optgroup label="Europe" disabled>
+                                    <option value="Italy">Italy</option>
+                                    <option value="Sweden">Sweden</option>
+                                    <option value="Spain">Spain</option>
+
+                                </optgroup>
+                                <optgroup label="Asia">
+                                    <option value="Palestine">Palestine</option>
+                                    <option value="South Korea">South Korea</option>
+                                    <option value="India">India</option>
+                                </optgroup>
+                            </select>
+                        </td>
+                    </tr>
+                    <!-- BirthDate -->
+                    <tr>
+                        <td>
+                            <label for="birthdate">Birthday</label>
+                        </td>
+                        <td colspan="2" class="center">
+                            <input type="date" name="birthdate" id="birthdate">
+                        </td>
+                    </tr>
+                    <!-- Interests -->
+                    <tr>
+                        <td colspan="3" class="center">
+                            <span><u>Interests</u></span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" class="center">
+                            <input type="checkbox" name="sports" id="sport">
+                            <label for="sport">Sports</label>
+                            <input type="checkbox" name="music" id="music">
+                            <label for="music">Music</label>
+                            <input type="checkbox" name="fashion" id="fashion">
+                            <label for="fashion">Fashion</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="3 center">
+                            <input type="checkbox" name="reading" id="reading">
+                            <label for="reading">Reading</label>
+                            <input type="checkbox" name="shopping" id="shopping">
+                            <label for="shopping">Shopping</label>
+                            <input type="checkbox" name="movies" id="movies">
+                            <label for="movies">Movies</label>
+                        </td>
+                    </tr>
+                    <!-- Bio -->
+                    <tr>
+                        <td colspan="3" class="center">
+                            <span><u>Bio</u></span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" class="center">
+                            <textarea></textarea>
+                        </td>
+                    </tr>
+                    <!-- buttons -->
+                    <tr>
+                        <td colspan="3" class="center">
+                            <button type="submit">Register</button>
+                            <button type="reset">Reset</button>
+                        </td>
+                    </tr>
+                </fieldset>
+            </form>
+        </table>
+    </div>
+
+</body>
+
+</html>
